@@ -298,9 +298,6 @@ sc.exe stop LanmanServer
 sc.exe config SstpSvc start= disabled
 sc.exe stop SstpSvc
 
-sc.exe config LanmanWorkstation start= demand
-sc.exe stop LanmanWorkstation
-
 sc.exe config ndu start= auto
 Set-Service -Name ndu -StartupType Automatic
 
