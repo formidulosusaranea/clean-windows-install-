@@ -4,8 +4,8 @@ sc.exe stop lmhosts
 sc.exe config FDResPub start= disabled
 sc.exe stop FDResPub
 
-sc.exe config CDPSvc start= disabled
-sc.exe stop CDPSvc
+sc.exe config CDPSvc start= demand
+sc.exe start CDPSvc
 
 sc.exe config  start= disabled
 sc.exe stop 
