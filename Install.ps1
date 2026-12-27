@@ -301,6 +301,9 @@ sc.exe stop SstpSvc
 sc.exe config ndu start= auto
 Set-Service -Name ndu -StartupType Automatic
 
+sc.exe config CDPSvc start= demand
+sc.exe start CDPSvc
+
 # ============================================
 # 7. ЗАДАНИЯ ПЛАНИРОВЩИКА
 # ============================================
