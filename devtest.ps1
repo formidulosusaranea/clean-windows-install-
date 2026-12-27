@@ -12,3 +12,10 @@ sc.exe stop
 
 sc.exe config  start= disabled
 sc.exe stop 
+
+sc.exe config EventSystem start= auto
+sc.exe start EventSystem
+sc.exe config SENS start= auto
+sc.exe start SENS
+
+
