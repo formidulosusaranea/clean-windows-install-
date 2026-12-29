@@ -301,8 +301,20 @@ sc.exe stop SstpSvc
 sc.exe config ndu start= auto
 Set-Service -Name ndu -StartupType Automatic
 
-sc.exe config CDPSvc start= demand
+sc.exe config CDPSvc start= auto
 sc.exe start CDPSvc
+
+sc.exe config lmhosts start= disabled
+sc.exe stop lmhosts
+
+sc.exe config EventSystem start= auto
+sc.exe start EventSystem
+
+sc.exe config SENS start= auto
+sc.exe start SENS
+
+sc.exe config FDResPub start= disabled
+sc.exe stop FDResPub
 
 # ============================================
 # 7. ЗАДАНИЯ ПЛАНИРОВЩИКА
